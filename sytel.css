@@ -1,0 +1,191 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.navbar {
+    padding: 2rem;
+    text-transform: uppercase;
+    font-size: 1rem;
+    font-weight: 800;
+}
+
+#hero {
+    background-image: url("https://images.pexels.com/photos/5412284/pexels-photo-5412284.jpeg");
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero h1{
+    text-transform: uppercase;
+    font-size: 5rem;
+}
+
+#hero p {
+    font-size: 1rem;
+}
+
+#hero button {
+    padding: 1rem;
+}
+
+#about {
+    padding: 4rem;
+    text-align: center;
+}
+
+#about h4 {
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+#about button {
+    padding: 1rem;
+}
+
+#service {
+    padding: 7rem;
+    background-color: rgb(3, 161, 188);
+    color: white;
+}
+
+#service i {
+    font-size: 5rem;
+}
+
+.service-text {
+    text-align: center;
+    padding: 1rem;
+}
+
+.service-text h3 {
+    font-size: 1rem;
+}
+
+.service-bootem {
+    background-image: url("https://images.pexels.com/photos/5412238/pexels-photo-5412238.jpeg");
+    height: 60vh;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.service-bootem h1 {
+    text-align: center;
+    font-size: 4rem;
+}
+
+#project h5 {
+    font-size: 1rem;
+    text-transform: uppercase;
+}
+
+#project h1 {
+    font-weight: 700;
+}
+
+.project-img-1 {
+    background-image: url("https://images.pexels.com/photos/4115388/pexels-photo-4115388.jpeg");
+    height: 50vh;
+    width: 50%;
+    background-position: center;
+    background-size: cover;
+}
+
+.project-img-2 {
+    background-image: url("https://images.pexels.com/photos/89625/pexels-photo-89625.jpeg");
+    height: 50vh;
+    width: 50%;
+    background-position: center;
+    background-size: cover;
+}
+
+.project-img-3 {
+    background-image: url("https://images.pexels.com/photos/5445608/pexels-photo-5445608.jpeg");
+    height: 50vh;
+    width: 50%;
+    background-position: center;
+    background-size: cover;
+}
+
+.project-img-4 {
+    background-image: url("https://images.pexels.com/photos/8406964/pexels-photo-8406964.jpeg");
+    height: 50vh;
+    width: 50%;
+    background-position: center;
+    background-size: cover;
+}
+
+.project-img {
+    padding: 5rem;
+}
+
+#contact {
+    background-color: rgb(3, 161, 188);
+    padding: 3rem;
+}
+
+.contact-button {
+    text-align: center;
+}
+
+@media screen and (max-width:326px) {
+    #hero h1 {
+        font-size: 2rem;
+    }
+
+    #hero p {
+    font-size: 0.8rem;
+}
+
+
+#about h4 {
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+#about button {
+    padding: 0.8rem;
+}
+
+#service i {
+    font-size: 2rem;
+}
+
+
+
+.service-text h3 {
+    font-size: 0.8rem;
+}
+
+.service-bootem h1 {
+    font-size: 1rem;
+}
+}
+
+@media screen and (max-width:376px) {
+       #hero h1 {
+        font-size: 1.5rem;
+    }
+
+    #hero p {
+    font-size: 0.8rem;
+}
+}
+
+
+@media screen and (max-width:767px) {
+    
+.service-bootem h1 {
+    text-align: center;
+    font-size: 1rem;
+}
+}
